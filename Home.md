@@ -5,6 +5,7 @@
 
 ### For face landmark detection we could analyze SOTA solutions found [here](https://paperswithcode.com/task/facial-landmark-detection) 
 
+### For speech, we need to find a speech to phonetic representation method such that it can be used in multiple languages or change the approach such that it only compares the sound to the baseline recording
 
 # Useful links
 ## KES-2020 Conference information
