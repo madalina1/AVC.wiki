@@ -1,0 +1,1 @@
+[Video of woman suffering from a stroke](https://www.youtube.com/watch?v=SUzqLeC6XTQ)
