@@ -1,0 +1,20 @@
+# Problem description
+
+# Proposed solution
+[A short presentation (Currently in Romanian)](https://docs.google.com/presentation/d/1CJuR7FklPAN7OK-NayPWGNaeKs8aiYhJgKgknbYT8c4/edit?fbclid=IwAR2FMrNkfZfX34xQyJ0ZuClN6MWDh8o2ZDHyQRMEjy7HcYSiSoDHADs-1MA#slide=id.g8140fec423_0_55)
+
+### For face landmark detection we could analyze SOTA solutions found [here](https://paperswithcode.com/task/facial-landmark-detection) 
+
+
+# Useful links
+## KES-2020 Conference information
+[Conference page](http://kes2020.kesinternational.org/)
+
+[Submission information](http://kes2020.kesinternational.org/submission.php)
+
+[We are suitable for invited session IS37](http://kes2020.kesinternational.org/cms/userfiles/is37.pdf)
+
+[We are also suitable to participate in the main/general track G4](http://kes2020.kesinternational.org/tracksessions.php)
+
+## Example papers
+[Dynamic Microservices to Create Scalable and Fault Tolerance Architecture](https://www.sciencedirect.com/science/article/pii/S187705091931467X?via=ihub&fbclid=IwAR36ubnsh5EsBlTAZXGzkUSKg3n95skmAI-JFDJoTDXjv5L0m6Tt2lCrLE0)
