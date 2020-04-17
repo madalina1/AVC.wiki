@@ -19,3 +19,6 @@
 
 ## Example papers
 [Dynamic Microservices to Create Scalable and Fault Tolerance Architecture](https://www.sciencedirect.com/science/article/pii/S187705091931467X?via=ihub&fbclid=IwAR36ubnsh5EsBlTAZXGzkUSKg3n95skmAI-JFDJoTDXjv5L0m6Tt2lCrLE0)
+
+## References
+[Droopy Mouth Detection Model in stroke warning](https://www.researchgate.net/publication/311754038_Droopy_Mouth_Detection_Model_in_stroke_warning) (look at references and citations for our own references)
