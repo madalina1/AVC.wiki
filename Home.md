@@ -25,5 +25,7 @@
 
 [StrokeSave](https://arxiv.org/pdf/1907.05358.pdf)
 
+[Japan Stroke Scale](https://www.ahajournals.org/doi/pdf/10.1161/01.STR.32.8.1800)
+
 ## Potential Datasets
 [FACIAL PARALYSIS DATASET](https://ieee-dataport.org/documents/facial-paralysis-dataset)
