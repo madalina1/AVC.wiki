@@ -27,7 +27,7 @@
 
 [Japan Stroke Scale](https://www.ahajournals.org/doi/pdf/10.1161/01.STR.32.8.1800)
 
-[Japan Stroke Scale 2.0](https://www.medscape.com/viewarticle/900518)
+[Japan Stroke Scale 2.0](https://www.researchgate.net/publication/326356145_Clinical_Prediction_Rules_to_Classify_Types_of_Stroke_at_Prehospital_Stage_Japan_Urgent_Stroke_Triage_JUST_Score)
 
 ## Potential Datasets
 [FACIAL PARALYSIS DATASET](https://ieee-dataport.org/documents/facial-paralysis-dataset)
