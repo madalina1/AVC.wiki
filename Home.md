@@ -22,6 +22,7 @@
 
 ## References
 [Droopy Mouth Detection Model in stroke warning](https://www.researchgate.net/publication/311754038_Droopy_Mouth_Detection_Model_in_stroke_warning) (look at references and citations for our own references)
+
 [StrokeSave](https://arxiv.org/pdf/1907.05358.pdf)
 
 ## Potential Datasets
