@@ -7,6 +7,8 @@
 
 ### For speech, we need to find a speech to phonetic representation method such that it can be used in multiple languages or change the approach such that it only compares the sound to the baseline recording
 
+### Text to Phonetic representation tool for multiple languages [here](https://languagelearning.stackexchange.com/questions/3406/is-there-a-way-to-find-out-the-ipa-of-words-from-different-languages)
+
 # Useful links
 ## KES-2020 Conference information
 [Conference page](http://kes2020.kesinternational.org/)
